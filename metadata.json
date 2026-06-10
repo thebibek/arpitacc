@@ -1,0 +1,6 @@
+{
+  "name": "Personal Ledger & Expense Tracker",
+  "description": "A complete personal finance tracker with ledgers for cash and bank transactions, account groups, and visual reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
